@@ -6,4 +6,4 @@ This [Kodi](http://kodi.tv/) add-on mimics the now discontinued Collections feat
 
 ####Links
 * [Collection Creation Guide](https://github.com/SportySpice/Collections/wiki/Collection-Creation-Guide)
-* [Kodi Forums Thread](http://forum.kodi.tv/showthread.php?tid=227806)
+* [Kodi Forum Thread](http://forum.kodi.tv/showthread.php?tid=227806)
