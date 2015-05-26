@@ -5,4 +5,4 @@ This [Kodi](http://kodi.tv/) add-on mimics the now discontinued Collections feat
 
 
 ####Links
-[Forum Thread](http://forum.kodi.tv/showthread.php?tid=227806)
+[Kodi Forums Thread](http://forum.kodi.tv/showthread.php?tid=227806)
