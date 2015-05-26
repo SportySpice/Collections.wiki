@@ -1,4 +1,4 @@
-### Basic Collection
+#### Basic Collection
 Collections are defined using a custom XML file. A lot of effort and time was put into making sure these files will be highly easy to create/read/modify, your 5 year old sister could probably do it. Start by simply creating a file called xxx.xml inside _userdata/addon_data/plugin.video.collections/collections_ and edit it with your favorite text editor. [Notepad++](https://notepad-plus-plus.org/) or [Sublime](http://www.sublimetext.com/) are recommended for proper text highlighting, but anything will work. A basic collection file looks like this:
 
 
@@ -22,7 +22,7 @@ It is pretty self explanatory. On the top after the `<collection>` tag you enter
 
 
 
-### Channel ID
+#### Channel ID
 Some rare channels don't have a username, instead they only have a Channel ID. For example for MMOs.com (https://www.youtube.com/channel/UCyo2qIKo9q0ukew4WHlw2mQ) the Channel ID is, you guessed it, [i]UCyo2qIKo9q0ukew4WHlw2mQ[/i]. We can add these kind of channels using the [i]id[/i] attribute:
 [php]<collection> Technology
 	<channels>
@@ -42,7 +42,7 @@ Notice I also added an XML comment at the end of the line: <[i]!--MMOs.com-->[/i
 
 
 
-#### Playlists
+##### Playlists
 We can also add playlists to our collection using their ID. For IGN News (https://www.youtube.com/playlist?list=PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje) the ID is, you once again guessed it, [i]PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje[/i]. A collection using this playlist would look like this:
 
 [php]<collection> Technology
