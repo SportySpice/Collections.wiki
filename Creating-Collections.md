@@ -2,14 +2,14 @@ Collections are defined using a custom XML file. A lot of effort and time was pu
 
 A basic collection file looks like this:
 ### Technology.xml
-`<collection> Technology`
-	`<channels>`
-		`LinusTechTips	`
-		`Techquickie	`
-		`CNETTV 	`
-		`techcrunch	`
-		`wired	`
-		`TheAndroidizen`
+	<collection> Technology
+		<channels>
+			LinusTechTips
+			Techquickie
+			CNETTV
+			techcrunch
+			wired
+			TheAndroidizen
 
 It is pretty self explanatory. On the top after the [i]<collection>[/i] tag you enter the channel's title (it does not have to be same as the file name). Below the [i]<channels>[/i] tag simply add any channel you want by its username. for Wired ( http://www.youtube.com/user/wired) the username is [i]wired[/i]. As you see, it's very easy to grab a channel's username from its own link.
 
