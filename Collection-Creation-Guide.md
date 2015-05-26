@@ -1,0 +1,5 @@
+[Creating Collections](https://github.com/SportySpice/Collections/wiki/Creating-Collections)
+[Setting Limits](https://github.com/SportySpice/Collections/wiki/Limits)
+[Setting Unwatched Only](https://github.com/SportySpice/Collections/wiki/Unwatched)
+[Assigning Icons](https://github.com/SportySpice/Collections/wiki/Icons-&-Thumbnails)
+[Tree Organization (subfolders)](https://github.com/SportySpice/Collections/wiki/Subfolders)
