@@ -46,7 +46,7 @@ Notice I also added an XML comment at the end of the line: ```<!--MMOs.com-->```
 
 
 #### Playlists
-We can also add playlists to our collection using their ID. For IGN News (https://www.youtube.com/playlist?list=PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje) the ID is, you once again guessed it, _PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje_. A collection using this playlist would look like this:
+We can also add playlists to our collection using their ID. For IGN News (https://www.youtube.com/playlist?list=PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje), the ID is, you once again guessed it, _PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje_. A collection using this playlist would look like this:
 ```xml
 <collection> Technology
 	<channels>
