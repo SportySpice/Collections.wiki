@@ -15,7 +15,7 @@ _Technology.xml_
 		TheAndroidizen
 ```
 
-It is pretty self explanatory. On the top after the `<collection>` tag you enter the channel's title (it does not have to be same as the file name). Below the `<channels>` tag simply add any channel you want by its username. For Wired ( http://www.youtube.com/user/wired), the username is "wired". As you see, it's very easy to grab a channel's username from its own link.
+It is pretty self explanatory. On the top after the `<collection>` tag you enter the collections's title (it does not have to be same as the file name). Below the `<channels>` tag simply add any channel you want by its username. For Wired ( http://www.youtube.com/user/wired), the username is "wired". As you see, it's very easy to grab a channel's username from its own link.
 
 
 
