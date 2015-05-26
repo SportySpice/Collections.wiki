@@ -1,15 +1,15 @@
 Collections are defined using a custom XML file. A lot of effort and time was put into making sure these files will be highly easy to create/read/modify, your 5 year old sister could probably do it. Start by simply creating a file called xxx.xml inside [i]userdata/addon_data/plugin.video.collections/collections[/i] and edit it with your favorite text editor. I recommend using [url=https://notepad-plus-plus.org/]Notepad++[/url] or [url=http://www.sublimetext.com/]Sublime[/url] for proper text highlighting, but anything will work.
 
 A basic collection file looks like this:
-Technology.xml
-<collection> Technology
-	<channels>
-		LinusTechTips	
-		Techquickie	
-		CNETTV 	
-		techcrunch	
-		wired	
-		TheAndroidizen
+### Technology.xml
+`<collection> Technology`
+	`<channels>`
+		`LinusTechTips	`
+		`Techquickie	`
+		`CNETTV 	`
+		`techcrunch	`
+		`wired	`
+		`TheAndroidizen`
 
 It is pretty self explanatory. On the top after the [i]<collection>[/i] tag you enter the channel's title (it does not have to be same as the file name). Below the [i]<channels>[/i] tag simply add any channel you want by its username. for Wired ( http://www.youtube.com/user/wired) the username is [i]wired[/i]. As you see, it's very easy to grab a channel's username from its own link.
 
