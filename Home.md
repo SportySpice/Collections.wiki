@@ -7,4 +7,5 @@ This [Kodi](http://kodi.tv/) add-on mimics the now discontinued Collections feat
 ####Links
 * [Collection Creation Guide](https://github.com/SportySpice/Collections/wiki/Collection-Creation-Guide)
 * [Kodi Forum Thread](http://forum.kodi.tv/showthread.php?tid=227806)
+* [Future Features & Plans](https://github.com/SportySpice/Collections/wiki/Future-Features-&-Plans)
 * [How can you help?](https://github.com/SportySpice/Collections/wiki/How-can-you-help%3F)
