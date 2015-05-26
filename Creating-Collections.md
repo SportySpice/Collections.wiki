@@ -23,8 +23,9 @@ It is pretty self explanatory. On the top after the `<collection>` tag you enter
 
 
 #### Channel ID
-Some rare channels don't have a username, instead they only have a Channel ID. For example for MMOs.com (https://www.youtube.com/channel/UCyo2qIKo9q0ukew4WHlw2mQ) the Channel ID is, you guessed it, [i]UCyo2qIKo9q0ukew4WHlw2mQ[/i]. We can add these kind of channels using the [i]id[/i] attribute:
-[php]<collection> Technology
+Some rare channels don't have a username, instead they only have a Channel ID. For example for MMOs.com (https://www.youtube.com/channel/UCyo2qIKo9q0ukew4WHlw2mQ) the Channel ID is, you guessed it, "UCyo2qIKo9q0ukew4WHlw2mQ". We can add these kind of channels using the `id` attribute:
+'''xml
+<collection> Technology
 	<channels>
 		LinusTechTips	
 		Techquickie	
@@ -32,7 +33,7 @@ Some rare channels don't have a username, instead they only have a Channel ID. F
 		techcrunch	
 		wired	
 		TheAndroidizen
-		UCyo2qIKo9q0ukew4WHlw2mQ < id>					<!--MMOs.com-->[/php]
+		UCyo2qIKo9q0ukew4WHlw2mQ < id>					<!--MMOs.com-->'''
 
 Notice I also added an XML comment at the end of the line: <[i]!--MMOs.com-->[/i]. This is completely optional and is ignored by the add-on. For your own organization however, it is very recommended to add these kind comments. You can add them at any line.
 
