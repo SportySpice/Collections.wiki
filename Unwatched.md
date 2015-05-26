@@ -1,0 +1,15 @@
+A collection can be set to show only unwatched videos using the `<unwatched>` attribute:
+```xml
+<collection unwatched> Technology
+	<channels>
+		LinusTechTips
+		Techquickie
+		CNETTV < limit=10>
+		techcrunch
+		wired
+		TheAndroidizen
+		UCyo2qIKo9q0ukew4WHlw2mQ < id>			<!--MMOs.com-->
+		
+	<playlists>
+		PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje				<!--IGN News-->
+```
