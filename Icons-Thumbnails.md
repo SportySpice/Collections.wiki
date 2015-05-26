@@ -1,0 +1,1 @@
+It is possible to set an image for each collection. Start by creating a subfolder called **\_images** in the same folder as your collection file. Copy any gif/png image to this folder, and rename it to the exact same name as your collection's file. For **Technology.xml** this will be either **/\_images/Technology.png** or **/\_images/Technology.jpg**.
