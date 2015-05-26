@@ -63,5 +63,5 @@ We can also add playlists to our collection using their ID. For IGN News (https:
 ```
 
 
-
-And that's about it for basic collection creation. You can now go ahead and create your own collections.
+####Summary
+That's about it for basic collection creation. As you see, it's very simple. You can now go ahead and create your own collections!
