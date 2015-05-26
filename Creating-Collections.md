@@ -42,7 +42,7 @@ Notice I also added an XML comment at the end of the line: <[i]!--MMOs.com-->[/i
 
 
 
-##### Playlists
+#### Playlists
 We can also add playlists to our collection using their ID. For IGN News (https://www.youtube.com/playlist?list=PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje) the ID is, you once again guessed it, [i]PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje[/i]. A collection using this playlist would look like this:
 
 [php]<collection> Technology
