@@ -14,6 +14,7 @@
 * Super/Sub Collections: create a collection of collections
 
 ####Visuals
+* Auto set view
 * Custom titles for each source
 * Custom video title formats
 * Video quality selection (currently always 720p)
@@ -27,7 +28,6 @@
 ####Performance
 * Performance improvements by imporoving caching functions (video info, source info, video lists, etc)
 * Performance imrpovements by removing 3rd party libraries and using only needed code
-
 
 
 
