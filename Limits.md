@@ -37,7 +37,7 @@ Now all the sources in our collection are limited to 15 videos. CNET and MMOs.co
 ####Collection Limit
 It is also possible to set a limit for the total amount of videos we will have in the entire collection. This is done using the `<climit=xx>` attribute:
 ```xml
-<collection limit=15 climit=70> Technology
+<collection climit=70> Technology
 	<channels>
 		LinusTechTips
 		Techquickie
