@@ -1,5 +1,5 @@
 #### Basic Collections
-Collections are defined using a custom XML file. A lot of effort and time was put into making sure these files will be highly easy to create/read/modify, your 5 year old sister could probably do it. Start by simply creating a file called xxx.xml inside _userdata/addon_data/plugin.video.collections/collections_ and edit it with your favorite text editor. [Notepad++](https://notepad-plus-plus.org/) or [Sublime](http://www.sublimetext.com/) are recommended for proper text highlighting, but anything will work. A basic collection file looks like this:
+Collections are defined using a custom XML file. A lot of effort and time was put into making sure these files will be highly easy to create/read/modify, your 5 year old sister could probably do it. Start by simply creating a file called xxx.xml inside _userdata/addon_data/plugin.video.collections/collections_ and edit it with your favorite text editor. [Notepad++](https://notepad-plus-plus.org/) or [Sublime](http://www.sublimetext.com/) are recommended for proper syntax highlighting, but anything will work. A basic collection file looks like this:
 
 
 
