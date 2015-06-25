@@ -1,4 +1,4 @@
-A collection can be set to show only unwatched videos using the `unwatched` attribute:
+A collection's feed can be set to show only unwatched videos using the `unwatched` attribute:
 ```xml
 <collection> Technology
 	<channels>
