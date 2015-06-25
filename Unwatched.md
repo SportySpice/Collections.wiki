@@ -1,6 +1,6 @@
-A collection can be set to show only unwatched videos using the `<unwatched>` attribute:
+A collection can be set to show only unwatched videos using the `unwatched` attribute:
 ```xml
-<collection unwatched> Technology
+<collection> Technology
 	<channels>
 		LinusTechTips
 		Techquickie
@@ -12,4 +12,7 @@ A collection can be set to show only unwatched videos using the `<unwatched>` at
 		
 	<playlists>
 		PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje				<!--IGN News-->
+
+	<views>
+		<feed unwatched>
 ```
