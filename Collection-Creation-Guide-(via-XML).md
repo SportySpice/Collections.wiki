@@ -1,4 +1,4 @@
-*** UPDATE: As of version 2.0 everything can be done using the addon's UI. Manual XML editing is no longer needed. Going this route is completely optional.
+*** UPDATE: As of version 2.0 everything can be done using the addon's UI. Manual XML editing is no longer needed, and is completely optional.
 
 * [Creating Collections](https://github.com/SportySpice/Collections/wiki/Creating-Collections)
 * [Setting Limits](https://github.com/SportySpice/Collections/wiki/Limits)
