@@ -52,19 +52,6 @@ It is also possible to set a limit for the entire feed:
 		
 	<playlists>
 		PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje				<!--IGN News-->
-
-<collection> Technology
-	<channels>
-		LinusTechTips
-		Techquickie
-		CNETTV < limit=10>
-		techcrunch
-		wired
-		TheAndroidizen
-		UCyo2qIKo9q0ukew4WHlw2mQ < id limit=8>			<!--MMOs.com-->
-		
-	<playlists>
-		PLraFbwCoisJBTyMjQXyP8zf3EB3sUdUje				<!--IGN News-->
 		
 	<views>
 		<feed limit=70>
