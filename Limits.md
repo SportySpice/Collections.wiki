@@ -40,7 +40,7 @@ Now all the sources in our collection are limited to 15 videos. CNET and MMOs.co
 ####Feed Limit
 It is also possible to set a limit for the entire feed:
 ```xml
-<collection climit=70> Technology
+<collection> Technology
 	<channels>
 		LinusTechTips
 		Techquickie
